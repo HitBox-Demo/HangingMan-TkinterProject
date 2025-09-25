@@ -4,19 +4,15 @@ A simple Hangman Game built with Python Tkinter for the GUI. The project include
 
 ## 📂 Project Structure
 HangMan
-│
-├── HangMan(tkinter)
-│   └── dist/
-│           └── hangman.exe     # Executable file to run the game
-|    ├── hangman.py             # Main Python source code
-|    ├── words.txt              # Word list used in the game
-|    └── stats.txt              # Game statistics file (created/updated during play)
-|
-├── HangMan 1            # First Ver.
-|
-├── HangMan_Commented    # Commented Codes
-|
-└── README.md            # Documentation
+│ HangMan(tkinter)
+- dist/ hangman.exe     # Executable file to run the game
+- hangman.py             # Main Python source code
+- words.txt              # Word list used in the game
+- stats.txt              # Game statistics file (created/updated during play)
+
+- HangMan 1            # First Ver.
+- HangMan_Commented    # Commented Codes
+- README.md            # Documentation
 
 ## ▶️ How to Run
 Option 1: Run the Executable
